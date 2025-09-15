@@ -1,0 +1,10 @@
+transformers
+datasets
+fastapi
+uvicorn
+mediapipe
+opencv-python
+numpy
+matplotlib
+jinja2
+python-multipart
